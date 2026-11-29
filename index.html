@@ -379,6 +379,8 @@ body.scroll-effects .scroll-entry:not(.in-view){opacity:0;transform:translateY(2
   display:block;margin:0;font-size:clamp(19px,5.4vw,30px);font-weight:600;line-height:1.17;
 }
 .scratch-confirmation{width:94%;margin:8px auto 0;color:#73523e;font-size:clamp(13px,3.5vw,16px);line-height:1.26}
+.scratch-section .scratch-reveal{top:27%}
+.scratch-section .scratch-confirmation{font-size:clamp(12px,3.3vw,15px);line-height:1.2;text-wrap:pretty}
 .scratch-foil{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
 .scratch-date.is-finishing .scratch-foil{pointer-events:none}
 .scratch-date.is-scratching .scratch-instruction{opacity:0}
@@ -653,12 +655,12 @@ body.scroll-effects .scroll-entry:not(.in-view){opacity:0;transform:translateY(2
   <div class="scratch-surface">
     <div class="scratch-reveal" aria-hidden="true">
       <time class="auspicious-date" id="wedding-date" datetime="2026-12-26" data-t="weddingDateShort" tabindex="-1"></time>
+      <p class="scratch-confirmation" data-t="auspiciousDate"></p>
     </div>
     <canvas class="scratch-foil" aria-hidden="true"></canvas>
     <p class="scratch-instruction" data-t="scratchDate" aria-hidden="true"></p>
     <button type="button" class="scratch-fallback" aria-controls="wedding-date" data-t="revealDate"></button>
   </div>
-  <p class="scratch-confirmation" data-t="auspiciousDate" hidden></p>
 </div>
 </section><section id="invitation-page" class="hero sacred-page" aria-labelledby="invitation-title" tabindex="-1"><div class="heavenly-light" aria-hidden="true"></div><article class="invitation-card"><div class="card-corner tl" aria-hidden="true">❦</div><div class="card-corner tr" aria-hidden="true">❦</div><div class="card-corner bl" aria-hidden="true">❦</div><div class="card-corner br" aria-hidden="true">❦</div><svg class="sacred-ganpati" viewBox="0 0 180 180" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <circle cx="90" cy="83" r="66" stroke-width=".65" opacity=".2"/>
@@ -1161,7 +1163,6 @@ function revealWeddingDate(moveFocus = false) {
     instruction.hidden = true;
     revealButton.hidden = true;
     weddingDate.parentElement.removeAttribute('aria-hidden');
-    scratch.querySelector('.scratch-confirmation').hidden = false;
     if (moveFocus) weddingDate.focus({preventScroll:true});
   };
   if (!foilPainted || motionPreference.matches || !foil.animate) {
