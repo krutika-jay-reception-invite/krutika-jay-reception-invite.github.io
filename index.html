@@ -990,9 +990,10 @@ function renderEvents() {
  const details = copy[lang];
  let eventIndex = 0;
  document.querySelector('#days').innerHTML = details.events.map((events, day) => {
+   if (day === 0) return '';
    const date = details.datesShort[day];
-   const rows = events.map((name, index) => {
-     const alignment = eventIndex % 2 ? ' is-reversed' : '';
+   const rows = events.slice(1).map((name, index) => {
+     const alignment = (eventIndex + 5) % 2 ? ' is-reversed' : '';
      const unrolled = unrolledEvents.has(eventIndex++) ? ' is-unrolled' : '';
      return `<article class="procession-row${alignment}${unrolled}">
        <div class="event-banner">
@@ -1003,7 +1004,7 @@ function renderEvents() {
            <div class="scroll-frame" aria-hidden="true"><span>❧</span><span>❧</span><span>❧</span><span>❧</span></div>
            <span class="banner-ornament" aria-hidden="true">❦</span>
            <h4>${name}</h4>
-           <time>${details.times[day][index]}</time>
+           <time>${details.times[day][index + 1]}</time>
          </div>
          <div class="scroll-rod scroll-rod--bottom" aria-hidden="true"></div>
        </div>
