@@ -672,7 +672,7 @@ body.scroll-effects .scroll-entry:not(.in-view){opacity:0;transform:translateY(2
 <path d="M65 112c-13 3-21 15-18 27M115 112c13 3 21 15 18 27M61 121c-6 9-5 18 2 23M119 121c6 9 5 18-2 23"/>
 <path d="M49 130c-11-8-23 1-19 13 4 13 25 17 46 12M131 130c11-8 23 1 19 13-4 13-25 17-46 12M42 164q48 7 96 0"/>
 <path d="M37 118v-12q0-5 4-5t4 5v9M35 120c-4-3-6 1-3 6l6 7M136 120q7-7 13 0M138 115l5-9 5 9"/>
-</svg><p class="ganesh-prayer" data-t="ganeshPrayer"></p><p class="invocation" data-t="invocation"></p><h2 id="invitation-title" class="invitation-title" data-t="invitationTitle"></h2><div class="sacred-rule" aria-hidden="true">✧</div><p class="sacred-intro" data-t="sacredIntro"></p><p class="hometown" data-t="brideHome"></p><div class="family-block bride-family"><p class="parents" data-t="brideParents"></p><p class="relation" data-t="daughterOf"></p></div><h1 class="formal-name" data-t="brideFormal"></h1><p class="wedding-union" data-t="weddingUnion"></p><p class="formal-name bride-name" data-t="groomFormal"></p><p class="hometown" data-t="groomHome"></p><div class="family-block groom-family"><p class="parents" data-t="groomParents"></p><p class="relation" data-t="sonOf"></p></div><p class="auspicious-date" data-t="auspiciousDate"></p><p class="family-invite" data-t="familyInvite"></p><div class="sacred-rule" aria-hidden="true">✧</div><p class="sacred-closing" data-t="sacredClosing"></p><a class="button celebration-link" href="#celebrations" data-t="discover"></a></article></section><section class="royal-portraits" aria-labelledby="portrait-title">
+</svg><p class="ganesh-prayer" data-t="ganeshPrayer"></p><p class="invocation" data-t="invocation"></p><h2 id="invitation-title" class="invitation-title" data-t="invitationTitle"></h2><div class="sacred-rule" aria-hidden="true">✧</div><p class="sacred-intro" data-t="sacredIntro"></p><p class="hometown" data-t="brideHome"></p><div class="family-block bride-family"><p class="parents" data-t="brideParents"></p><p class="relation" data-t="daughterOf"></p></div><h1 class="formal-name" data-t="brideFormal"></h1><p class="wedding-union" data-t="weddingUnion"></p><p class="formal-name bride-name" data-t="groomFormal"></p><p class="hometown" data-t="groomHome"></p><div class="family-block groom-family"><p class="parents" data-t="groomParents"></p><p class="relation" data-t="sonOf"></p></div><p class="auspicious-date" data-t="auspiciousDate"></p><p class="family-invite" data-t="familyInvite"></p><div class="sacred-rule" aria-hidden="true">✧</div><p class="sacred-closing" data-t="sacredClosing"></p></article></section><section class="royal-portraits" aria-labelledby="portrait-title">
   <h2 id="portrait-title" data-t="portraitTitle"></h2>
   <div class="portrait-pair">
     <button type="button" class="portrait-shutter shutter-control" aria-expanded="false" aria-controls="groom-art">
@@ -689,15 +689,6 @@ body.scroll-effects .scroll-entry:not(.in-view){opacity:0;transform:translateY(2
 </section>
 
 <section class="countdown-section"><div class="eyebrow" data-t="countdownTitle"></div><div class="countdown" aria-label="Wedding countdown"></div></section>
-<section class="schedule" id="celebrations">
-  <div class="eyebrow" data-t="together"></div>
-  <h2 data-t="celebrations"></h2>
-  <div class="ornament" aria-hidden="true">❦</div>
-  <div class="royal-procession">
-    <div class="procession-track" aria-hidden="true"><img class="procession-car" src="./procession-car.webp" alt="" decoding="async"></div>
-    <div class="days" id="days"></div>
-  </div>
-</section>
 <section class="venue reveal"><svg class="temple" viewBox="0 0 180 120" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 110h160M20 103h140M30 95h120V65H30v30M23 65h134L90 50 23 65ZM65 50V35h50v15M70 35 90 10l20 25M90 10V0l15 4-15 4M77 95V72q13-16 26 0v23M40 76h15v19M125 95V76h15M38 66v-8M142 66v-8"/></svg><div class="eyebrow" data-t="venueLabel"></div><h2 data-t="venue"></h2><p data-t="address"></p><div class="line"></div><a class="button" href="https://share.google/Y071H4zzC0nV3YYYM" target="_blank" rel="noopener"><svg class="directions-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-t="directions"></span></a></section><section class="family-section reveal" aria-labelledby="nimantrak-title">
 <div class="ornament" aria-hidden="true">❦</div>
 <h2 id="nimantrak-title" data-t="nimantrakTitle"></h2>
@@ -977,44 +968,12 @@ copy.hi.palaceCities = 'अहमदाबाद · कोलकाता';
 copy.gu.palaceCities = 'અમદાવાદ · કોલકાતા';
 let lang=localStorage.getItem('wedding-language')||'en';if(!copy[lang])lang='en';
 function countdown(){const left=Math.max(0,new Date('2026-12-26T15:15:00+05:30')-Date.now());const values=[Math.floor(left/86400000),Math.floor(left/3600000)%24,Math.floor(left/60000)%60,Math.floor(left/1000)%60];document.querySelector('.countdown').innerHTML=values.map((n,i)=>`<div><b>${n.toLocaleString(lang==='gu'?'gu-IN':lang==='hi'?'hi-IN':'en-IN',{minimumIntegerDigits:2})}</b><small>${copy[lang].days[i]}</small></div>`).join('')}
-const unrolledEvents = new Set();
-function renderEvents() {
- const details = copy[lang];
- let eventIndex = 0;
- document.querySelector('#days').innerHTML = details.events.map((events, day) => {
-   if (day === 0) return '';
-   const date = details.datesShort[day];
-   const rows = events.slice(1).map((name, index) => {
-     const alignment = (eventIndex + 5) % 2 ? ' is-reversed' : '';
-     const unrolled = unrolledEvents.has(eventIndex++) ? ' is-unrolled' : '';
-     return `<article class="procession-row${alignment}${unrolled}">
-       <div class="event-banner">
-         <div class="scroll-rod scroll-rod--top" aria-hidden="true">
-           <span class="scroll-tassel"></span><span class="scroll-tassel"></span>
-         </div>
-         <div class="event-scroll-paper">
-           <div class="scroll-frame" aria-hidden="true"><span>❧</span><span>❧</span><span>❧</span><span>❧</span></div>
-           <span class="banner-ornament" aria-hidden="true">❦</span>
-           <h4>${name}</h4>
-           <time>${details.times[day][index + 1]}</time>
-         </div>
-         <div class="scroll-rod scroll-rod--bottom" aria-hidden="true"></div>
-       </div>
-       <p class="event-stamp" aria-hidden="true">${date}</p>
-     </article>`;
-   }).join('');
-   return `<section class="procession-day" aria-labelledby="procession-day-${day}">
-     <h3 class="visually-hidden" id="procession-day-${day}">${date}</h3>${rows}
-   </section>`;
- }).join('');
-}
 function render(){
  document.documentElement.lang=lang;
  document.querySelector('.palace-open').setAttribute('aria-label',copy[lang].palaceOpen);
  renderFamily();
  document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=copy[lang][e.dataset.t]);
  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
- renderEvents();
  countdown();
 }
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{lang=b.dataset.lang;localStorage.setItem('wedding-language',lang);render()});render();setInterval(countdown,1000);
@@ -1090,7 +1049,7 @@ const entryObserver = new IntersectionObserver(entries => {
 }, {threshold: .08});
 document.body.classList.add('scroll-effects');
 document.querySelectorAll(
-  '.invitation-card, .countdown-section > *, .scratch-section > *, #celebrations > :not(.royal-procession), .venue, .family-section.reveal'
+  '.invitation-card, .countdown-section > *, .scratch-section > *, .venue, .family-section.reveal'
 ).forEach(section => {
   section.classList.add('scroll-entry');
   entryObserver.observe(section);
@@ -1245,42 +1204,5 @@ if (brush) {
 } else {
   revealWeddingDate();
 }
-
-const dayList = document.querySelector('#days');
-const processionCar = document.querySelector('.procession-car');
-let processionFrame = 0;
-
-function updateProcession() {
- processionFrame = 0;
- const rows = dayList.querySelectorAll('.procession-row');
- const car = processionCar.getBoundingClientRect();
- const carCenter = car.top + car.height / 2;
- let current = null;
- if (car.height && carCenter > 0 && carCenter < window.innerHeight) {
-   for (const row of rows) {
-     const box = row.getBoundingClientRect();
-     const distance = Math.abs(box.top + box.height / 2 - carCenter);
-     if (distance <= Math.min(78, box.height * .36)) {
-       current = row;
-       break;
-     }
-   }
- }
- rows.forEach((row, index) => {
-   row.classList.toggle('is-current', row === current);
-   if (row === current) {
-     unrolledEvents.add(index);
-     row.classList.add('is-unrolled');
-   }
- });
-}
-function queueProcession() {
- if (!processionFrame) processionFrame = requestAnimationFrame(updateProcession);
-}
-window.addEventListener('scroll', queueProcession, {passive:true});
-window.addEventListener('resize', queueProcession);
-new ResizeObserver(queueProcession).observe(dayList);
-new MutationObserver(queueProcession).observe(dayList, {childList:true});
-queueProcession();
 
 </script></body></html>
